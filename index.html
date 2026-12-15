@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#0b1014">
+  <title>베스퍼폴 — 부서진 종소리</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%230d141c' d='M0 0h48v48H0z'/%3E%3Cpath fill='none' stroke='%23e8c18b' stroke-width='2' d='M19 6a15 15 0 1 0 10 0M24 1v46M10 12l14 18 14-18'/%3E%3C/svg%3E">
+  
+  
+  
+  
+<link rel="stylesheet" href="./play.css"><link rel="preload" as="image" href="./cover.jpg"></head>
+<body>
+  <main id="game" aria-label="Vesperfall">
+    <canvas id="view" aria-label="Third-person game world"></canvas>
+    <section id="loading" class="cover">
+      <div id="sigil"></div><div class="loadWord">베스퍼폴</div>
+      <div class="loadingLine"><i id="loadProgress"></i></div>
+      <div id="loadText">계곡에 빛을 비추는 중</div>
+      <div id="error" hidden></div><button id="retry" onclick="location.reload()">다시 열기</button>
+    </section>
+    <section id="title" class="cover" hidden>
+      <div class="titleMain">
+        <div id="logo"></div>
+        <nav id="titleButtons" class="mainMenu" aria-label="Main menu"></nav>
+      </div>
+      <div id="titleGuide" class="footerHint"></div>
+      <div class="version"><button data-cmd="language" id="languageToggle" data-verbatim>English</button></div>
+    </section>
+    <section id="hud" hidden>
+      <div id="vitals"></div>
+      <div id="compass"></div>
+      <div id="quest"></div>
+      <div id="foeBar"></div>
+      <div id="floating"></div>
+      <div id="prompt"></div>
+      <div id="tonic"></div>
+      <div id="arts"></div>
+      <div id="notices"></div>
+      <div id="flourish"></div>
+      <div id="banner"></div>
+      <div id="tips"></div>
+      <div id="hudFade"></div>
+    </section>
+    <section id="modal" class="cover" hidden></section>
+    <section id="cinema" class="cover" hidden>
+      <div id="dialogue"><h3></h3><p></p></div>
+      <div id="skip"></div>
+    </section>
+    <div id="shade"></div>
+    <aside id="diagnostic" hidden></aside>
+  </main>
+  <script type="module" src="./play.js"></script>
+  
+</body>
+</html>
