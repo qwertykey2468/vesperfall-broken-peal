@@ -4,13 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
   <meta name="theme-color" content="#0b1014">
-  <title>베스퍼폴 — 부서진 종소리 | v38</title>
+  <title>베스퍼폴 — 부서진 종소리 | v39</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 48 48' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath fill='%230d141c' d='M0 0h48v48H0z'/%3E%3Cpath fill='none' stroke='%23e8c18b' stroke-width='2' d='M19 6a15 15 0 1 0 10 0M24 1v46M10 12l14 18 14-18'/%3E%3C/svg%3E">
-  
-  
-  
-  
-<link rel="stylesheet" href="./play.css?v=1ea0dcbc99"><link rel="preload" as="image" href="./cover.jpg"></head>
+
+
+
+
+
+<link rel="stylesheet" href="./play.css?v=a0f5b3c09c"><link rel="preload" as="image" href="./cover.jpg"></head>
 <body>
   <main id="game" aria-label="Vesperfall">
     <canvas id="view" aria-label="Third-person game world"></canvas>
@@ -26,18 +27,22 @@
         <nav id="titleButtons" class="mainMenu" aria-label="Main menu"></nav>
       </div>
       <div id="titleGuide" class="footerHint"></div>
-      <div class="version"><span class="graphics-trial">그래픽 v38</span> <button data-cmd="language" id="languageToggle" data-verbatim>English</button></div>
+      <div class="version"><span class="graphics-trial">그래픽 v39</span> <button data-cmd="language" id="languageToggle" data-verbatim>English</button></div>
     </section>
     <section id="hud" hidden>
-      <div id="vitals"></div>
+      <div class="playerDock">
+        <div id="vitals"></div>
+        <div id="tonic"></div>
+      </div>
       <div id="compass"></div>
-      <div id="quest"></div>
+      <div class="fieldLog">
+        <div id="quest"></div>
+        <div id="notices"></div>
+      </div>
       <div id="foeBar"></div>
       <div id="floating"></div>
       <div id="prompt"></div>
-      <div id="tonic"></div>
       <div id="arts"></div>
-      <div id="notices"></div>
       <div id="flourish"></div>
       <div id="banner"></div>
       <div id="tips"></div>
@@ -51,7 +56,7 @@
     <div id="shade"></div>
     <aside id="diagnostic" hidden></aside>
   </main>
-  <script type="module" src="./play.js?v=c8166d2093"></script>
-  
+  <script type="module" src="./play.js?v=cb06826364"></script>
+
 </body>
 </html>
